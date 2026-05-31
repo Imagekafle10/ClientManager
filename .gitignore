@@ -1,0 +1,20 @@
+# build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# logs
+*.log
+
+# publish
+publish/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+appsettings.Development.json
